@@ -1,3 +1,5 @@
+![Image](https://i.ibb.co/FkkmpSb4/The-2025-Developer-Guide-to-Accessing-Deep-Seek-R1-and-Qwen-APIs.jpg)
+
 <div class="modal-body">
 <div class="cplm-post">
 <p dir="ltr">The DeepSeek-R1 and Qwen model families represent major advancements in AI reasoning, coding, and multilingual understanding. Whether you're building intelligent enterprise software, language tools, or next-gen research projects, this 2025 platform guide walks you through where and how to access these models&mdash;along with features and developer tools.</p>
